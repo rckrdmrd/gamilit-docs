@@ -1,0 +1,5 @@
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=gamilit_platform
+DB_USER=gamilit_user
+DB_PASSWORD=mhXk+upgHBLuNNnRqWEzNo4i9RUvIhrj
